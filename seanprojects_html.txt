@@ -1,0 +1,40 @@
+<html>
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<link href="SeanProjectsStyle.css" rel="stylesheet" type="text/css" />
+	<link href="http://www.killertechwolf.com/favicon.ico" rel="shortcut icon" />
+	<title>Sean&#39;s Projects</title>
+	<!--<script>
+			var displaysp = prompt("Please enter the password.", '');
+			if (displaysp == "SeansProjects"){
+				document.getElementByTagName("body").style.display = 'block';
+			} else {
+				alert("That is incorrect. Please try again.");
+				window.location.href = "http://killertechwolf.com/";
+			}
+		</script>-->
+</head>
+<body>
+<div style="padding-bottom:3%;">
+<h1 id="header-title">Sean&#39;s Current Projects</h1>
+</div>
+
+<p></p>
+
+<div id="seansprojects" style="text-align:center;margin-top=10px;"><br />
+<br />
+<a id="Japan_Packing" href="http://killertechwolf.com/SeanProjects/JapanPackingList/JapanPackingList_2016.html"><button id="Japan_Packing_btn" class="projectbutton" type="button">Japan Packing List Project</button></a><br />
+<br />
+<a id="Bi_Functions" href="http://killertechwolf.com/SeanProjects/MathFunctionsBilingual/MathFunctionsRevisedBilingual.html"><button id="Bi_Functions_btn" class="projectbutton" type="button">Bilingual Functions Project</button></a><br />
+<br />
+<a id="Uramichi_no_Boken" href="https://www.killertechwolf.com/SeanProjects/Uramichi-no-Boken/index.html"><button id="Uramichi_no_Boken_btn" class="projectbutton" type="button">Uramichi no Boken (React Project)</button></a><br />
+<br />
+<a id="DBZ_Fanpage" href="http://killertechwolf.com/SeanProjects/DBZFanPage/DBZhomepage.html"><button id="DBZ_Fanpage_btn" class="projectbutton" onclick="alert('This is a fan page. All content belongs to and is owned by Funimation. Artwork created by Akira Toriyama. Character bio information from http://dragonball.wikia.com.');" type="button">Dragonball Z Fan Page (Under Construction)</button></a><br /><br /></div>
+
+<p></p>
+
+<div style="text-align:left;position:fixed;bottom:0%;left:0%;margin:5px;"><a id="Wordpress_page" href="http://www.killertechwolf.com/WordPressPages/Sean/"><button id="Wordpress_page_btn" class="projectbutton" style="margin:0px;padding:5px;" type="button">Sean WordPress Top</button></a>
+
+<div style="text-align:right;position:fixed;bottom:0%;right:0%;margin:5px;"><a id="top_return" href="http://www.killertechwolf.com/"><button id="top_return_btn" class="projectbutton" style="margin:0px;padding:5px;" type="button">Return to Top</button></a></div>
+</div>
+</body>
+</html>

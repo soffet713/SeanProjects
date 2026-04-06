@@ -1,0 +1,162 @@
+body
+{
+	background-image:url('./assets/japan-flag-wallpaper.jpg');
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-position: center center;
+	background-size: cover;
+  -ms-background-size: cover;
+  -o-background-size: cover;
+  -moz-background-size: cover;
+  -webkit-background-size: cover;
+}
+
+/* Ensure the app takes up the full screen */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+h1
+{
+	text-align: center;
+	background-color:#808080;
+	color:#00BFFF;
+	opacity:0.8;
+	box-shadow:0px 10px 10px;
+	border-radius:5px;
+  margin: 1vh auto -5vh auto; /* Centers the box itself */
+  width: 80%;
+	padding:2vh;
+	font-size:200%;
+	font-family: "Courier New", Courier, monospace;
+	text-decoration: underline;
+}
+
+span button:hover{ -webkit-transform:scale(1.05); -moz-transform:scale(1.05); transform: scale(1.05);}
+
+.title-underline {
+  background: var(--primary-500);
+  width: 7rem;
+  height: 0.25rem;
+  margin: 0 auto;
+  margin-top: 1rem;
+}
+
+.projects-wrapper {
+  flex-grow: 1; 
+  display: flex;
+  justify-content: center; /* Horizontal center */
+  align-items: center;     /* Vertical center */
+  padding: 20px;
+}
+
+.projects
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.project_button
+{
+	border-radius: 5px;
+  color: #CC0000;
+  padding: 20px 30px;         /* Larger padding for a bigger "hit" area */
+  border: 2px solid #CC0000;  /* Standardizing the border */
+  margin: 10px;
+  
+  /* Your New Styles */
+  font-size: 1.25rem;         /* Makes text larger */
+  transition: transform 0.2s; /* Smooths out the hover effect */
+  width: 100%;
+}
+
+.project_button:focus {
+  outline: 3px solid #00BFFF;
+  transform: scale(1.05);
+}
+
+.wordpress_div
+{
+  text-align:left;
+  position:fixed;
+  bottom:0%;
+  left:0%;
+  margin:5px;
+}
+
+.wordpress_btn
+{
+  margin:0px;
+  padding:5px;
+}
+
+.top_return_div
+{
+  text-align:right;
+  position:fixed;
+  bottom:0%;
+  right:0%;
+  margin:5px;
+}
+
+.top_return_btn
+{
+  margin:0px;
+  padding:5px;
+}
+
+button:hover{text-decoration: underline; cursor:pointer;}
+
+/* Mobile First: Buttons stack naturally at the bottom of the page */
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 2rem 0;
+}
+
+.footer_btn {
+  margin: 0;
+  padding: 10px 20px;
+  width: 90%; /* Easy to tap on mobile */
+}
+
+/* Desktop: Fix buttons to the corners */
+@media screen and (min-width: 768px) {
+  .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .footer-nav {
+    display: block; /* Remove flex column */
+  }
+
+  .wordpress_div {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+  }
+
+  .top_return_div {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .footer_btn {
+    width: auto;
+    padding: 5px 15px;
+  }
+}
